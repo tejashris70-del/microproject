@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f8;
+}
+
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.search-section, .result-section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.search-section input {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+.search-section button {
+    padding: 10px 15px;
+}
+
+#errorMsg {
+    color: red;
+    margin-top: 10px;
+}
+
+.result-section {
+    display: none;
+}
+
+.student-details p {
+    margin: 5px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #0059b3;
+    color: white;
+}
+
+.summary {
+    margin-top: 15px;
+}
+
+#resultStatus.pass {
+    color: green;
+    font-weight: bold;
+}
+
+#resultStatus.fail {
+    color: red;
+    font-weight: bold;
+}
+
+#resultStatus.distinction {
+    color: blue;
+    font-weight: bold;
+}
+
+.actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.actions button {
+    padding: 10px 15px;
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+    .search-section input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

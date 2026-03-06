@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Result Display System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ✅ ONLY ONE CSS LINK HERE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>KBP College of Engineering</h1>
+    <p>Online Result Portal</p>
+</header>
+
+<section class="search-section">
+    <h2>Search Result</h2>
+    <input type="text" id="rollInput" placeholder="Enter Roll Number">
+    <button onclick="viewResult()">View Result</button>
+    <p id="errorMsg"></p>
+</section>
+
+<section class="result-section" id="resultSection">
+    <h2>Student Result</h2>
+
+    <div class="student-details">
+        <p><strong>Name:</strong> <span id="studentName"></span></p>
+        <p><strong>Roll No:</strong> <span id="studentRoll"></span></p>
+        <p><strong>Class:</strong> <span id="studentClass"></span></p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody id="marksTable"></tbody>
+    </table>
+
+    <div class="summary">
+        <p><strong>Total Marks:</strong> <span id="totalMarks"></span></p>
+        <p><strong>Percentage:</strong> <span id="percentage"></span>%</p>
+        <p><strong>Status:</strong> <span id="resultStatus"></span></p>
+    </div>
+
+    <div class="actions">
+        <button onclick="window.print()">Print Result</button>
+        <button onclick="resetResult()">Search Another Result</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
